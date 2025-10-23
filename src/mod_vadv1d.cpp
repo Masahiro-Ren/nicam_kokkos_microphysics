@@ -317,7 +317,7 @@ void vadv1d_prep( int    mkmin,
     for(size_t k = mkmin; k <= mkmax; k++)
     {
         double zzmax = std::numeric_limits<double>::min();
-        double zzmin = std::numeric_limits<double>::min();
+        double zzmin = std::numeric_limits<double>::max();
 
         for(size_t ij = 0; ij < ijdim; ij++)
         {
