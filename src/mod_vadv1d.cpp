@@ -316,8 +316,10 @@ void vadv1d_prep( int    mkmin,
     // setup limiter of max and min of kcell
     for(size_t k = mkmin; k <= mkmax; k++)
     {
-        double zzmax = std::numeric_limits<double>::min();
-        double zzmin = std::numeric_limits<double>::max();
+        // double zzmax = std::numeric_limits<double>::min();
+        // double zzmin = std::numeric_limits<double>::max();
+        double zzmax = h_zdis(k,0);
+        double zzmin = h_zdis(k,0);
 
         for(size_t ij = 0; ij < ijdim; ij++)
         {
