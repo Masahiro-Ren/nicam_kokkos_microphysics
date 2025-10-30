@@ -35,8 +35,8 @@ void vadv1d_getflux_new( int    mkmin,
 /**
  * Kokkos ver.
  */
-void vadv1d_prep( int    mkmin,
-                  int    mkmax,
+void vadv1d_prep( const int    mkmin,
+                  const int    mkmax,
                   const View1D<double, DEFAULT_MEM>&  dz       ,
                   const View1D<double, DEFAULT_MEM>&  zh       ,
                   const View2D<double, DEFAULT_MEM>&  wp       ,
