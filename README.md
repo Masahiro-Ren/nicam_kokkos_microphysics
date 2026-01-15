@@ -39,6 +39,9 @@ cmake -B build \
   -DCMAKE_CXX_COMPILER=FCCpx \
   -DKokkos_ROOT=/path/to/your/kokkos/lib64/cmake/Kokkos/ \
   -DARCHITECTURE=A64FX
+
+cd build 
+make
 ```
 
 ### ▶️ Flow Type II (Intel Cascade Lake + NVIDIA V100)
@@ -47,6 +50,9 @@ module load gcc/11.3.0 cuda/12.4.1 cmake
 cmake -B build \
   -DKokkos_ROOT=/path/to/your/kokkos/lib64/cmake/Kokkos \
   -DARCHITECTURE=V100
+
+cd build 
+make
 ```
 
 ### ▶️ Miyabi-G (NVIDIA GH200 Superchip)
@@ -55,6 +61,9 @@ cmake -B build \
   -DCMAKE_CXX_COMPILER=nvc++ \
   -DKokkos_ROOT=/path/to/your/kokkos/lib64/cmake/Kokkos \
   -DARCHITECTURE=GRACE_HOPPER
+
+cd build 
+make
 ```
 
 ### 🔧 Notes on OpenMP-Only Builds
@@ -68,7 +77,9 @@ Make sure to point Kokkos_ROOT to the appropriate version during configuration.
 
 ## Running Instructions
 
-Copy the executable file to the `run` directory, and create a job script suitable for your own system.
+~~Copy the executable file to the `run` directory, and create a job script suitable for your own system.~~
+
+Create a job script suitable for your own system
 
 The structure of the `run` directory should be as follows:
 
