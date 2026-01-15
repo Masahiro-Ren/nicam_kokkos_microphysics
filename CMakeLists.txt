@@ -24,5 +24,13 @@ add_executable(physicskernel_microphysics.exe ${SOURCES})
 # Link Kokkos
 target_link_libraries(physicskernel_microphysics.exe Kokkos::kokkos)
 
+# Copy executable to ./run right after build
+add_custom_command(TARGET physicskernel_microphysics.exe POST_BUILD
+  COMMAND ${CMAKE_COMMAND} -E copy_if_different
+          $<TARGET_FILE:physicskernel_microphysics.exe>
+          ${CMAKE_SOURCE_DIR}/run/
+  COMMENT "Copying physicskernel_microphysics.exe to ${CMAKE_SOURCE_DIR}/run"
+)
+
 # Optional: show compile flags
 message(STATUS "Compiling with CXX Flags: ${CMAKE_CXX_FLAGS}")
